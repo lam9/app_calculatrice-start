@@ -1,0 +1,37 @@
+# Created by pytest automatically.
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Environnements virtuels
+venv/
+.env/
+
+# VS Code
+.vscode/
+
+# Fichiers de tests et rapports
+*.log
+*.coverage
+htmlcov/
+
+# Fichiers temporaires
+*.tmp
+*.swp
+*.bak
+
+# Résultats de tests
+*.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Autres
+*.egg-info/
+dist/
+build/
